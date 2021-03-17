@@ -1,1 +1,1 @@
-                                          ### Power by Jvaldes
+### Power by Jvaldes
